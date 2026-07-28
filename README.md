@@ -9,6 +9,8 @@
 
 ###
 
+<h2 data-importer="text" align="left">Linguagens: & FrameWork</h2>
+
 <img data-importer="image" align="right" height="150" src="https://media.discordapp.net/attachments/1485619580406599690/1531367252308529453/1785176779319.jpg?ex=6a68f464&is=6a67a2e4&hm=29322d33e48fb2c028f8c06119c42f8d45555ebb13e35f7436e7dfc23d6f3f11&=&format=webp&width=1032&height=1376"  />
 
 ###
