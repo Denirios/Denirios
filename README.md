@@ -1,10 +1,10 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=header"/>
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=7F00FF&height=120&section=header"/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00bfbf&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+MY+NAME+is+Adenilton+Silva+Rios;Be+Welcome!+:%29)](https://git.io/typing-svg) 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=7F00FF&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+MY+NAME+is+Adenilton+Silva+Rios;Be+Welcome!;I'm+19+years+old;:%29)](https://git.io/typing-svg) 
 
 <div align="center">  
-  <img width="49%" height="195px" src="https://github-stats-extended.vercel.app/api?username=denirios&show_icons=true&count_private=true&hide_border=true&title_color=00bfbf&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117" alt="Adenilton Silva Rios github stats"/> 
-  <img width="41%" height="195px" src="https://github-stats-extended.vercel.app/api/top-langs/?username=denirios&layout=compact&hide_border=true&title_color=00bfbf&text_color=00bfbf&bg_color=0d1117" />
+  <img width="49%" height="195px" src="https://github-stats-extended.vercel.app/api?username=denirios&show_icons=true&count_private=true&hide_border=true&title_color=7F00FF&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117" alt="Adenilton Silva Rios github stats"/> 
+  <img width="41%" height="195px" src="https://github-stats-extended.vercel.app/api/top-langs/?username=denirios&layout=compact&hide_border=true&title_color=7F00FF&text_color=00bfbf&bg_color=0d1117" />
 </div>
 
 <div align="center">  
@@ -39,7 +39,7 @@
 ![Figma](https://img.shields.io/badge/-figma-0D1117?style=for-the-badge&logo=figma&labelColor=0D1117)&nbsp;
   
 ### Studying in this moment:
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-0D1117?style=for-the-badge&logo=kubernetes&logoColor=326CE5&labelColor=0D1117)&nbsp;
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-0D1117?style=for-the-badge&logo=kubernetes&logoColor=7F00FF&labelColor=0D1117)&nbsp;
 ![AWS](https://img.shields.io/badge/-AWS-0D1117?style=for-the-badge&logo=amazonwebservices&logoColor=white&labelColor=0D1117)&nbsp;
 
 <!-- <div align="center">
@@ -48,4 +48,4 @@
 <br></div> -->
 
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=footer"/>
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=7F00FF&height=120&section=footer"/>
