@@ -15,8 +15,8 @@
  
 ### Main skills:
 ![React.js](https://img.shields.io/badge/-C++-0D1117?style=for-the-badge&logo=C++&labelColor=0D1117)&nbsp;
-![Next.js](https://img.shields.io/badge/-Next.js-0D1117?style=for-the-badge&logo=nextdotjs&labelColor=0D1117)&nbsp;
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-0D1117?style=for-the-badge&logo=tailwindcss&labelColor=0D1117)&nbsp;
+![React.js](https://img.shields.io/badge/-Ruby-0D1117?style=for-the-badge&logo=Ruby&labelColor=0D1117)&nbsp;
+![Tailwind CSS](https://img.shields.io/badge/-Python-0D1117?style=for-the-badge&logo=python&labelColor=0D1117)&nbsp;
 
 
  
