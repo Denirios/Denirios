@@ -9,7 +9,7 @@
 
 <div align="center">  
 <a href="https://www.instagram.com/denirioss/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"</a>
-<a href="https://discord.com/users/1054538694532530206" target="_blank"><img src="https://img.shields.io/badge/-Discord-%23E4405F?style=for-the-badge&logo=Discord&logoColor=white"</a>
+<img src="https://img.shields.io/badge/-Discord-%231C7EBA?style=for-the-badge&logo=Discord&logoColor=white">
 </div> 
 
 <hr>
